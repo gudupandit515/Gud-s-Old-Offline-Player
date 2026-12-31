@@ -4,11 +4,11 @@ An offline music player with an old-school turntable look. It plays the songs al
 
 | Songs | Player | Folders | Bass / EQ |
 |---|---|---|---|
-| ![Songs]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/266ca26d-30c1-496d-85ef-988bdd895b4e" />
- | ![Player]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1735f70e-eb4c-4cdc-97b6-d99cb97b8a86" />
- | ![Folders]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6557ac03-8f13-48f9-9380-0f43a57923e8" />
- | ![Bass and EQ]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/d134f643-5956-4176-8140-b5fa383a565f" />
- |
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/63a582bc-d41b-4d79-b5f2-d5cfac86276c" /> <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/93bfad7c-31a9-419b-84d0-2a6cd8f2b4d6" /> <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6d857c8d-1c5f-4357-8497-891fbb216cab" /> <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/578833ee-f9f8-4bab-9f1a-315dd18d20ab" />
+
+
+
+
 
 *Screenshots are browser previews of the app’s UI with sample data.*
 
