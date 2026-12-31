@@ -4,7 +4,11 @@ An offline music player with an old-school turntable look. It plays the songs al
 
 | Songs | Player | Folders | Bass / EQ |
 |---|---|---|---|
-| ![Songs](screenshots/1-songs.png) | ![Player](screenshots/2-player.png) | ![Folders](screenshots/3-folders.png) | ![Bass and EQ](screenshots/4-bass-eq.png) |
+| ![Songs]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/266ca26d-30c1-496d-85ef-988bdd895b4e" />
+ | ![Player]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/1735f70e-eb4c-4cdc-97b6-d99cb97b8a86" />
+ | ![Folders]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6557ac03-8f13-48f9-9380-0f43a57923e8" />
+ | ![Bass and EQ]<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/d134f643-5956-4176-8140-b5fa383a565f" />
+ |
 
 *Screenshots are browser previews of the app’s UI with sample data.*
 
